@@ -7,6 +7,7 @@
 
 <br />
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-elsabahy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elsabahy/)
 [![GitHub](https://img.shields.io/badge/GitHub-Mohamed--Samir--11-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohamed-Samir-11)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedsamir6010@gmail.com)
 [![Location](https://img.shields.io/badge/Based%20In-Cairo%2C%20Egypt-0078D4?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
@@ -99,8 +100,9 @@ A **local-first Windows desktop AI voice companion** engineered for natural, ult
 | Project | Visibility | Stack | Highlights |
 | :--- | :---: | :--- | :--- |
 | **Authorized Fintech Risk Portal Security Assessment** *(2026)* | `Confidential` | `AppSec` `API Testing` `WAPT` | Conducted authorized web & backend security testing focusing on authorization, input validation, API/file handling, and runtime verification with formal reporting. |
-| **AI Desktop Assistant** *(2025)* | `Portfolio` | `Python` `Transformers` `LangChain` `SymPy` `Tkinter` | Desktop AI assistant combining NLP models, symbolic math solving, web search, automated plotting, data analysis, and code generation. |
-| **Data Structures & Algorithms Visualizer** *(2025)* | `Portfolio` | `Python` `Algorithms` `Graph Theory` | Practical visual implementation of core sorting (`Quick`, `Merge`, `Selection`, `Insertion`) and graph traversal (`BFS`, `DFS`, `UCS`) algorithms. |
+| **Data Structures & Algorithms Visualizer** *(05/2025)* | `Portfolio` | `Python` `Algorithms` `Graph Theory` | Practical visual implementation of core sorting (`Quick`, `Merge`, `Selection`, `Insertion`) and graph traversal (`BFS`, `DFS`, `UCS`) algorithms. |
+| **AI Desktop Assistant** *(01/2025)* | `Portfolio` | `Python` `Transformers` `LangChain` `SymPy` `Tkinter` | Desktop AI assistant combining NLP models, symbolic math solving, web search, automated plotting, data analysis, and code generation. |
+| **Ladder & Snake Game** *(12/2024)* | `LinkedIn` | `Desktop App` `Algorithm Design` `Data Structures` | Desktop game application engineered around algorithm design, data structures, and clean game-state logic. |
 | **[Web_Assignment_1](https://github.com/Mohamed-Samir-11/Web_Assignment_1)** | `Public` | `HTML5` `CSS3` `JavaScript` | Performance analysis report, multi-part web project, documentation, and an interactive calculator (`Part4_Calculator`). |
 | **[Assignment-Web-Lab](https://github.com/Mohamed-Samir-11/Assignment-Web-Lab)** | `Public` | `Web Lab` `Docs` | Academic web laboratory assignment documentation and deliverables. |
 
@@ -121,8 +123,8 @@ A **local-first Windows desktop AI voice companion** engineered for natural, ult
     <td width="50%" valign="top">
       <h4>🎓 Education & Training</h4>
       <ul>
-        <li><b>B.Sc. Computer Engineering (Cybersecurity Major)</b><br/><sub>Galala University · 2023 – Present</sub></li>
-        <li><b>Sprints × Microsoft</b> — Summer Camp in Cybersecurity <sub>(2025)</sub></li>
+        <li><b>B.Sc. Computer Engineering (Cybersecurity Major)</b><br/><sub>Galala University · Oct 2023 – Present</sub></li>
+        <li><b>Sprints × Microsoft</b> — Summer Camp in Cybersecurity<br/><sub>Issued Sep 2025 · Core Security & Networks Fundamentals</sub></li>
         <li><b>Harvard CS50</b> — Introduction to Cybersecurity <sub>(edX, 2025)</sub></li>
         <li><b>Cisco NetAcad</b> — Introduction to Cybersecurity <sub>(2025)</sub></li>
       </ul>
@@ -200,6 +202,7 @@ Available for **remote freelance projects**, **rapid SaaS MVPs**, **AI agent / R
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elsabahy/)
 [![Email Me](https://img.shields.io/badge/Reach%20Out-mohamedsamir6010%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedsamir6010@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,45:1d4ed8,100:050816&height=120&section=footer" width="100%" alt="Footer Banner" />
