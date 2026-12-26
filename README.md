@@ -202,6 +202,16 @@ A **local-first Windows desktop AI voice companion** engineered for natural, ult
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohamed-Samir-11&bg_color=0d1117&color=38bdf8&line=06b6d4&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
 </div>
 
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed-Samir-11/Mohamed-Samir-11/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed-Samir-11/Mohamed-Samir-11/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Mohamed-Samir-11/Mohamed-Samir-11/output/github-contribution-grid-snake-dark.svg" width="95%" />
+  </picture>
+</div>
+
 ---
 
 ## 🤝 Let's Build Something Real
