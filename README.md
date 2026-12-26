@@ -3,7 +3,7 @@
 <!-- Animated Hero Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:0f172a,70:1d4ed8,100:06b6d4&height=230&section=header&text=Mohamed%20Samir%20Elsabahy&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20Systems%20%E2%80%A2%20Autonomous%20Agents%20%E2%80%A2%20Cybersecurity%20Engineering%20%E2%80%A2%20Full-Stack&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Mohamed Samir Elsabahy Banner" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+VEYL+%E2%80%94+Autonomous+Intelligence+for+Cybersecurity;Architecting+Rofa+v2.5+%E2%80%94+Local+Egyptian+Arabic+AI+Companion;Full-Stack+Apps+%E2%80%A2+RAG+Pipelines+%E2%80%A2+Authorized+AppSec;Cybersecurity+Engineering+%40+Galala+University+%E2%80%A2+Open+for+Freelance)](https://github.com/Mohamed-Samir-11)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+VEYL+%E2%80%94+Autonomous+Intelligence+for+Cybersecurity;Architecting+Rofa+v2.5+%E2%80%94+Local+Egyptian+Arabic+AI+Companion;Full-Stack+Apps+%E2%80%A2+Computer+Vision+%E2%80%A2+Authorized+AppSec;Cybersecurity+Engineering+%40+Galala+University+%E2%80%A2+Open+for+Freelance)](https://github.com/Mohamed-Samir-11)
 
 <br />
 
@@ -28,16 +28,16 @@
 
 I'm **Mohamed Samir Mostafa Elsabahy** — a **Cybersecurity Engineering student** at **Galala University**, **AI Systems Builder**, **Penetration Tester**, and **Full-Stack Software Developer** based in **Egypt**.
 
-I build systems where **AI meets real-world execution and security**: from authorization-first security assurance platforms and local-first voice AI companions, to production-ready APIs, SaaS MVPs, and automated workflows.
+I build systems where **AI meets real-world execution and security**: from authorization-first security assurance platforms and local-first voice AI companions, to computer vision pipelines, cross-platform desktop apps, and full-stack SaaS MVPs.
 
 > *"Don't just detect problems or generate text — build systems that verify, prove, and close the loop safely."*
 
 | Focus Area | What I Build |
 | :--- | :--- |
 | **🛡️ AI-Driven Cybersecurity** | Authorization-first security assurance, AppSec/API testing, policy-gated remediation, audit-ready reporting |
-| **🤖 Local AI & Voice Agents** | Local LLM/VLM pipelines (`Ollama`), RAG + semantic memory (`bge-m3`), real-time STT/TTS companions |
-| **🌐 Full-Stack & SaaS MVPs** | Scalable REST APIs (`FastAPI`, `Django`, `Node.js`) paired with modern UIs (`React`, `Next.js`, `TypeScript`) |
-| **⚙️ Automation & Data** | AI workflows (`n8n`), intelligent scraping, bots, data pipelines, and algorithmic prototypes |
+| **🤖 Local AI, Vision & Voice Agents** | Local LLM/VLM pipelines (`Ollama`), RAG + semantic memory (`bge-m3`), STT/TTS companions, OpenCV/Dlib & thermal imaging |
+| **🌐 Full-Stack & Desktop Apps** | Scalable APIs (`FastAPI`, `Django`, `Node.js`), modern UIs (`React`, `Next.js`), cross-platform C++/Qt 6 apps |
+| **⚙️ Automation & Scientific Computing** | AI workflows (`n8n`), intelligent scraping, numerical solvers (`MATLAB`), and algorithmic visualizers |
 
 ---
 
@@ -95,16 +95,20 @@ A **local-first Windows desktop AI voice companion** engineered for natural, ult
 
 ---
 
-## 💼 Selected Engineering & Security Projects
+## 💼 Complete Projects Portfolio
 
-| Project | Visibility | Stack | Highlights |
-| :--- | :---: | :--- | :--- |
-| **Authorized Fintech Risk Portal Security Assessment** *(2026)* | `Confidential` | `AppSec` `API Testing` `WAPT` | Conducted authorized web & backend security testing focusing on authorization, input validation, API/file handling, and runtime verification with formal reporting. |
-| **Data Structures & Algorithms Visualizer** *(05/2025)* | `Portfolio` | `Python` `Algorithms` `Graph Theory` | Practical visual implementation of core sorting (`Quick`, `Merge`, `Selection`, `Insertion`) and graph traversal (`BFS`, `DFS`, `UCS`) algorithms. |
-| **AI Desktop Assistant** *(01/2025)* | `Portfolio` | `Python` `Transformers` `LangChain` `SymPy` `Tkinter` | Desktop AI assistant combining NLP models, symbolic math solving, web search, automated plotting, data analysis, and code generation. |
-| **Ladder & Snake Game** *(12/2024)* | `LinkedIn` | `Desktop App` `Algorithm Design` `Data Structures` | Desktop game application engineered around algorithm design, data structures, and clean game-state logic. |
-| **[Web_Assignment_1](https://github.com/Mohamed-Samir-11/Web_Assignment_1)** | `Public` | `HTML5` `CSS3` `JavaScript` | Performance analysis report, multi-part web project, documentation, and an interactive calculator (`Part4_Calculator`). |
-| **[Assignment-Web-Lab](https://github.com/Mohamed-Samir-11/Assignment-Web-Lab)** | `Public` | `Web Lab` `Docs` | Academic web laboratory assignment documentation and deliverables. |
+| Project | Date | Domain | Stack | Highlights |
+| :--- | :---: | :---: | :--- | :--- |
+| **Authorized Fintech Risk Portal Security Assessment** | `2026` | `AppSec` | `WAPT` `API Testing` `Backend Validation` | Confidential authorized assessment focused on authorization, input validation, API/file handling, and runtime verification with formal reporting. |
+| **Thermal Detection** | `05/2025` | `Computer Vision` | `Python` `Deep Learning` `Dlib` | Full suite for thermal image processing, data augmentation, automated downloading, synthetic thermal generation, customizable classification training, and live Dlib face-recognition demo. |
+| **Runge-Kutta Coupled ODE Solver** | `05/2025` | `Scientific Computing` | `MATLAB` `ode45` `Numerical Methods` | Solves coupled ordinary differential equations via the shooting method (`ode45` Runge-Kutta) for boundary value problems, visualizing velocity and temperature profiles. |
+| **Data Structures & Algorithms Visualizer** | `05/2025` | `Algorithms` | `Python` `Graph Theory` | Practical visual implementation of sorting (`Quick`, `Selection`, `Insertion`, `Merge`) and graph traversal (`BFS`, `DFS`, `UCS`) algorithms. |
+| **AI Desktop Assistant** | `01/2025` | `AI / NLP` | `Python` `Transformers` `LangChain` `SymPy` `Tkinter` | Desktop assistant combining NLP models, symbolic math solving, web search, automated plotting, data analysis, and code generation. |
+| **Facial Recognition** | `12/2024` | `Computer Vision` | `Python` `OpenCV` `Dlib` | Real-time facial recognition from a live camera feed with face detection, landmark prediction, and encoding comparison for security tasks. |
+| **Ladder & Snake Game** | `12/2024` | `Desktop App` | `C++` `Qt 6` `CMake` | Cross-platform desktop game with responsive GUI, built-in internationalization (i18n), OOP architecture, and CMake build management. |
+| **Secret Message** | `12/2024` | `Cryptography` | `Python` `Caesar Cipher` | Lightweight text encryption and decryption utility implementing the Caesar Cipher algorithm. |
+| **[Web_Assignment_1](https://github.com/Mohamed-Samir-11/Web_Assignment_1)** | `12/2025` | `Public Repo` | `HTML5` `CSS3` `JavaScript` | Performance analysis report, multi-part web project, documentation, and an interactive calculator (`Part4_Calculator`). |
+| **[Assignment-Web-Lab](https://github.com/Mohamed-Samir-11/Assignment-Web-Lab)** | `10/2025` | `Public Repo` | `Web Lab` `Docs` | Academic web laboratory assignment documentation and deliverables. |
 
 ---
 
@@ -136,7 +140,7 @@ A **local-first Windows desktop AI voice companion** engineered for natural, ult
 
 ## 🛠️ Tech Stack & Arsenal
 
-### **AI, LLMs & Autonomous Systems**
+### **AI, LLMs, Computer Vision & Autonomous Systems**
 ![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG%20Pipelines-0284C7?style=for-the-badge)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-1D4ED8?style=for-the-badge)
@@ -145,9 +149,10 @@ A **local-first Windows desktop AI voice companion** engineered for natural, ult
 ![Gemini](https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Whisper](https://img.shields.io/badge/Whisper%20STT-10A37F?style=for-the-badge)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Dlib](https://img.shields.io/badge/Dlib-0F766E?style=for-the-badge)
 
-### **Cybersecurity & Offensive/Defensive Tooling**
+### **Cybersecurity & Automation**
 ![Penetration Testing](https://img.shields.io/badge/Penetration%20Testing-B91C1C?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![API Security](https://img.shields.io/badge/Web%20%26%20API%20Security-0F172A?style=for-the-badge&logo=owasp&logoColor=white)
 ![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)
@@ -155,10 +160,13 @@ A **local-first Windows desktop AI voice companion** engineered for natural, ult
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n%20Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
-### **Languages & Full-Stack Development**
+### **Languages, Desktop, Scientific & Full-Stack**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Qt 6](https://img.shields.io/badge/Qt%206-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
